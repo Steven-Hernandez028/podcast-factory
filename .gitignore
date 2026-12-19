@@ -1,0 +1,14 @@
+# Claves — nunca subir
+.env
+**/.env
+
+# Salidas y temporales
+runs/
+**/runs/
+*.rar
+*.mp3
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc

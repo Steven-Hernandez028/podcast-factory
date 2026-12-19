@@ -1,0 +1,402 @@
+[
+ {
+  "id": "ep101",
+  "pillar": "predictions",
+  "title": "The future of remote work: the contrarian view",
+  "topic": "the future of remote work",
+  "angle": "the contrarian view",
+  "premise": "A host and a pragmatic expert discuss the future of remote work; the episode focuses on the contrarian view for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep102",
+  "pillar": "personal_finance",
+  "title": "Building a second income stream: the honest math",
+  "topic": "building a second income stream",
+  "angle": "the honest math",
+  "premise": "A host and a pragmatic expert discuss building a second income stream; the episode focuses on the honest math for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep103",
+  "pillar": "personal_finance",
+  "title": "The quiet power of a cut dollar vs an earned dollar: a beginner's first move",
+  "topic": "the quiet power of a cut dollar vs an earned dollar",
+  "angle": "a beginner's first move",
+  "premise": "A host and a pragmatic expert discuss the quiet power of a cut dollar vs an earned dollar; the episode focuses on a beginner's first move for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep104",
+  "pillar": "predictions",
+  "title": "The widening gap between ai-users and non-users: how to position now",
+  "topic": "the widening gap between AI-users and non-users",
+  "angle": "how to position now",
+  "premise": "A host and a pragmatic expert discuss the widening gap between AI-users and non-users; the episode focuses on how to position now for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep105",
+  "pillar": "ai_monetization",
+  "title": "Pricing your ai services: a weekend experiment",
+  "topic": "pricing your AI services",
+  "angle": "a weekend experiment",
+  "premise": "A host and a pragmatic expert discuss pricing your AI services; the episode focuses on a weekend experiment for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep106",
+  "pillar": "ai_monetization",
+  "title": "The skills that stay valuable in an ai economy: the honest effort required",
+  "topic": "the skills that stay valuable in an AI economy",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss the skills that stay valuable in an AI economy; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep107",
+  "pillar": "ai_monetization",
+  "title": "Automating a boring job with ai: zero to first client",
+  "topic": "automating a boring job with AI",
+  "angle": "zero to first client",
+  "premise": "A host and a pragmatic expert discuss automating a boring job with AI; the episode focuses on zero to first client for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep108",
+  "pillar": "ai_monetization",
+  "title": "Ai tools that pay for themselves: the trap to avoid",
+  "topic": "AI tools that pay for themselves",
+  "angle": "the trap to avoid",
+  "premise": "A host and a pragmatic expert discuss AI tools that pay for themselves; the episode focuses on the trap to avoid for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep109",
+  "pillar": "predictions",
+  "title": "Financial independence in an ai era: the contrarian view",
+  "topic": "financial independence in an AI era",
+  "angle": "the contrarian view",
+  "premise": "A host and a pragmatic expert discuss financial independence in an AI era; the episode focuses on the contrarian view for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep110",
+  "pillar": "ai_monetization",
+  "title": "Ai voice and podcast production as a business: a realistic first dollar",
+  "topic": "AI voice and podcast production as a business",
+  "angle": "a realistic first dollar",
+  "premise": "A host and a pragmatic expert discuss AI voice and podcast production as a business; the episode focuses on a realistic first dollar for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep111",
+  "pillar": "predictions",
+  "title": "The next wave of automation: the risk and the opportunity",
+  "topic": "the next wave of automation",
+  "angle": "the risk and the opportunity",
+  "premise": "A host and a pragmatic expert discuss the next wave of automation; the episode focuses on the risk and the opportunity for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep112",
+  "pillar": "ai_monetization",
+  "title": "Finding underserved niches with ai: zero to first client",
+  "topic": "finding underserved niches with AI",
+  "angle": "zero to first client",
+  "premise": "A host and a pragmatic expert discuss finding underserved niches with AI; the episode focuses on zero to first client for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep113",
+  "pillar": "personal_finance",
+  "title": "Building a second income stream: a beginner's first move",
+  "topic": "building a second income stream",
+  "angle": "a beginner's first move",
+  "premise": "A host and a pragmatic expert discuss building a second income stream; the episode focuses on a beginner's first move for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep114",
+  "pillar": "personal_finance",
+  "title": "Building a 6-month runway: the mistake almost everyone makes",
+  "topic": "building a 6-month runway",
+  "angle": "the mistake almost everyone makes",
+  "premise": "A host and a pragmatic expert discuss building a 6-month runway; the episode focuses on the mistake almost everyone makes for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep115",
+  "pillar": "predictions",
+  "title": "The one prediction that matters most for your money: the contrarian view",
+  "topic": "the one prediction that matters most for your money",
+  "angle": "the contrarian view",
+  "premise": "A host and a pragmatic expert discuss the one prediction that matters most for your money; the episode focuses on the contrarian view for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep116",
+  "pillar": "ai_monetization",
+  "title": "Turning one skill into an ai micro-service: the honest effort required",
+  "topic": "turning one skill into an AI micro-service",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss turning one skill into an AI micro-service; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep117",
+  "pillar": "predictions",
+  "title": "Digital currencies and everyday money: the risk and the opportunity",
+  "topic": "digital currencies and everyday money",
+  "angle": "the risk and the opportunity",
+  "premise": "A host and a pragmatic expert discuss digital currencies and everyday money; the episode focuses on the risk and the opportunity for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep118",
+  "pillar": "ai_monetization",
+  "title": "Selling ai-generated content ethically: the honest effort required",
+  "topic": "selling AI-generated content ethically",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss selling AI-generated content ethically; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep119",
+  "pillar": "ai_monetization",
+  "title": "Building recurring revenue with ai automations: the honest effort required",
+  "topic": "building recurring revenue with AI automations",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss building recurring revenue with AI automations; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep120",
+  "pillar": "personal_finance",
+  "title": "The real cost of 'small' daily spending: the fastest path",
+  "topic": "the real cost of 'small' daily spending",
+  "angle": "the fastest path",
+  "premise": "A host and a pragmatic expert discuss the real cost of 'small' daily spending; the episode focuses on the fastest path for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep121",
+  "pillar": "ai_monetization",
+  "title": "Reselling ai automations to clients: a weekend experiment",
+  "topic": "reselling AI automations to clients",
+  "angle": "a weekend experiment",
+  "premise": "A host and a pragmatic expert discuss reselling AI automations to clients; the episode focuses on a weekend experiment for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep122",
+  "pillar": "ai_monetization",
+  "title": "Prompt engineering as a paid skill: the trap to avoid",
+  "topic": "prompt engineering as a paid skill",
+  "angle": "the trap to avoid",
+  "premise": "A host and a pragmatic expert discuss prompt engineering as a paid skill; the episode focuses on the trap to avoid for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep123",
+  "pillar": "personal_finance",
+  "title": "Automating your savings: the fastest path",
+  "topic": "automating your savings",
+  "angle": "the fastest path",
+  "premise": "A host and a pragmatic expert discuss automating your savings; the episode focuses on the fastest path for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep124",
+  "pillar": "ai_monetization",
+  "title": "Building a simple ai tool and charging for it: a realistic first dollar",
+  "topic": "building a simple AI tool and charging for it",
+  "angle": "a realistic first dollar",
+  "premise": "A host and a pragmatic expert discuss building a simple AI tool and charging for it; the episode focuses on a realistic first dollar for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep125",
+  "pillar": "predictions",
+  "title": "The economics of attention and content: what it means for you",
+  "topic": "the economics of attention and content",
+  "angle": "what it means for you",
+  "premise": "A host and a pragmatic expert discuss the economics of attention and content; the episode focuses on what it means for you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep126",
+  "pillar": "ai_monetization",
+  "title": "Ai bookkeeping and invoicing help: what works in 2026",
+  "topic": "AI bookkeeping and invoicing help",
+  "angle": "what works in 2026",
+  "premise": "A host and a pragmatic expert discuss AI bookkeeping and invoicing help; the episode focuses on what works in 2026 for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep127",
+  "pillar": "ai_monetization",
+  "title": "Ai bookkeeping and invoicing help: the trap to avoid",
+  "topic": "AI bookkeeping and invoicing help",
+  "angle": "the trap to avoid",
+  "premise": "A host and a pragmatic expert discuss AI bookkeeping and invoicing help; the episode focuses on the trap to avoid for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep128",
+  "pillar": "personal_finance",
+  "title": "The psychology of overspending: the honest math",
+  "topic": "the psychology of overspending",
+  "angle": "the honest math",
+  "premise": "A host and a pragmatic expert discuss the psychology of overspending; the episode focuses on the honest math for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep129",
+  "pillar": "personal_finance",
+  "title": "Sinking into and climbing out of overdraft: a step you can take this week",
+  "topic": "sinking into and climbing out of overdraft",
+  "angle": "a step you can take this week",
+  "premise": "A host and a pragmatic expert discuss sinking into and climbing out of overdraft; the episode focuses on a step you can take this week for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep130",
+  "pillar": "ai_monetization",
+  "title": "Finding underserved niches with ai: what works in 2026",
+  "topic": "finding underserved niches with AI",
+  "angle": "what works in 2026",
+  "premise": "A host and a pragmatic expert discuss finding underserved niches with AI; the episode focuses on what works in 2026 for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep131",
+  "pillar": "ai_monetization",
+  "title": "Ai tools that pay for themselves: a realistic first dollar",
+  "topic": "AI tools that pay for themselves",
+  "angle": "a realistic first dollar",
+  "premise": "A host and a pragmatic expert discuss AI tools that pay for themselves; the episode focuses on a realistic first dollar for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep132",
+  "pillar": "personal_finance",
+  "title": "Frugal living without misery: a step you can take this week",
+  "topic": "frugal living without misery",
+  "angle": "a step you can take this week",
+  "premise": "A host and a pragmatic expert discuss frugal living without misery; the episode focuses on a step you can take this week for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep133",
+  "pillar": "ai_monetization",
+  "title": "Avoiding ai side-hustle scams: a weekend experiment",
+  "topic": "avoiding AI side-hustle scams",
+  "angle": "a weekend experiment",
+  "premise": "A host and a pragmatic expert discuss avoiding AI side-hustle scams; the episode focuses on a weekend experiment for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep134",
+  "pillar": "ai_monetization",
+  "title": "Ai customer-support bots for small shops: a weekend experiment",
+  "topic": "AI customer-support bots for small shops",
+  "angle": "a weekend experiment",
+  "premise": "A host and a pragmatic expert discuss AI customer-support bots for small shops; the episode focuses on a weekend experiment for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep135",
+  "pillar": "predictions",
+  "title": "The one prediction that matters most for your money: what it means for you",
+  "topic": "the one prediction that matters most for your money",
+  "angle": "what it means for you",
+  "premise": "A host and a pragmatic expert discuss the one prediction that matters most for your money; the episode focuses on what it means for you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep136",
+  "pillar": "predictions",
+  "title": "The future of personal banking: the contrarian view",
+  "topic": "the future of personal banking",
+  "angle": "the contrarian view",
+  "premise": "A host and a pragmatic expert discuss the future of personal banking; the episode focuses on the contrarian view for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep137",
+  "pillar": "personal_finance",
+  "title": "The one-page money plan: the mistake almost everyone makes",
+  "topic": "the one-page money plan",
+  "angle": "the mistake almost everyone makes",
+  "premise": "A host and a pragmatic expert discuss the one-page money plan; the episode focuses on the mistake almost everyone makes for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep138",
+  "pillar": "predictions",
+  "title": "The creator economy's next phase: the contrarian view",
+  "topic": "the creator economy's next phase",
+  "angle": "the contrarian view",
+  "premise": "A host and a pragmatic expert discuss the creator economy's next phase; the episode focuses on the contrarian view for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep139",
+  "pillar": "predictions",
+  "title": "The gig economy in an ai world: the smart bet",
+  "topic": "the gig economy in an AI world",
+  "angle": "the smart bet",
+  "premise": "A host and a pragmatic expert discuss the gig economy in an AI world; the episode focuses on the smart bet for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep140",
+  "pillar": "ai_monetization",
+  "title": "Ai voice and podcast production as a business: the honest effort required",
+  "topic": "AI voice and podcast production as a business",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss AI voice and podcast production as a business; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep141",
+  "pillar": "personal_finance",
+  "title": "Taxes without the panic: a beginner's first move",
+  "topic": "taxes without the panic",
+  "angle": "a beginner's first move",
+  "premise": "A host and a pragmatic expert discuss taxes without the panic; the episode focuses on a beginner's first move for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep142",
+  "pillar": "predictions",
+  "title": "What retirement looks like for younger workers: what it means for you",
+  "topic": "what retirement looks like for younger workers",
+  "angle": "what it means for you",
+  "premise": "A host and a pragmatic expert discuss what retirement looks like for younger workers; the episode focuses on what it means for you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep143",
+  "pillar": "personal_finance",
+  "title": "Index funds explained simply: a beginner's first move",
+  "topic": "index funds explained simply",
+  "angle": "a beginner's first move",
+  "premise": "A host and a pragmatic expert discuss index funds explained simply; the episode focuses on a beginner's first move for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep144",
+  "pillar": "personal_finance",
+  "title": "Surviving a layoff financially: what nobody tells you",
+  "topic": "surviving a layoff financially",
+  "angle": "what nobody tells you",
+  "premise": "A host and a pragmatic expert discuss surviving a layoff financially; the episode focuses on what nobody tells you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep145",
+  "pillar": "ai_monetization",
+  "title": "The realistic income from ai side hustles: the honest effort required",
+  "topic": "the realistic income from AI side hustles",
+  "angle": "the honest effort required",
+  "premise": "A host and a pragmatic expert discuss the realistic income from AI side hustles; the episode focuses on the honest effort required for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep146",
+  "pillar": "ai_monetization",
+  "title": "Using ai to find freelance clients: a weekend experiment",
+  "topic": "using AI to find freelance clients",
+  "angle": "a weekend experiment",
+  "premise": "A host and a pragmatic expert discuss using AI to find freelance clients; the episode focuses on a weekend experiment for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep147",
+  "pillar": "predictions",
+  "title": "Ai's impact on white-collar work: the smart bet",
+  "topic": "AI's impact on white-collar work",
+  "angle": "the smart bet",
+  "premise": "A host and a pragmatic expert discuss AI's impact on white-collar work; the episode focuses on the smart bet for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep148",
+  "pillar": "personal_finance",
+  "title": "Money habits of people who stay afloat: what nobody tells you",
+  "topic": "money habits of people who stay afloat",
+  "angle": "what nobody tells you",
+  "premise": "A host and a pragmatic expert discuss money habits of people who stay afloat; the episode focuses on what nobody tells you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep149",
+  "pillar": "ai_monetization",
+  "title": "Ai content repurposing as a service: what works in 2026",
+  "topic": "AI content repurposing as a service",
+  "angle": "what works in 2026",
+  "premise": "A host and a pragmatic expert discuss AI content repurposing as a service; the episode focuses on what works in 2026 for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ },
+ {
+  "id": "ep150",
+  "pillar": "personal_finance",
+  "title": "Getting out of credit card debt: what nobody tells you",
+  "topic": "getting out of credit card debt",
+  "angle": "what nobody tells you",
+  "premise": "A host and a pragmatic expert discuss getting out of credit card debt; the episode focuses on what nobody tells you for a listener trying to survive and get ahead financially in 2026, including where AI fits."
+ }
+]

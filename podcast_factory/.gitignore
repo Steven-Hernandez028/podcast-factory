@@ -1,0 +1,4 @@
+.env
+runs/
+*.rar
+__pycache__/
